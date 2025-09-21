@@ -33,7 +33,7 @@ A complete web-based system for barangay governance and resident services.
 4. **Login**
    - Go to: `http://localhost/barangay/login.php`
    - Username: `admin`
-   - Password: `admin123`
+   - Password: `password`
 
 ## 📁 System Structure
 
@@ -53,7 +53,7 @@ barangay/
 
 | Username | Password | Role  |
 |----------|----------|-------|
-| admin    | admin123 | Admin |
+| admin    | password | Admin |
 
 ## 🌐 Main Pages
 
